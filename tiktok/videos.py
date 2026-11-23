@@ -164,6 +164,54 @@ V['23-jar-lamp'] = dict(style='spot', name='Ceramic jar table lamp', end='Under 
     dict(img='JARLAMP_3', dur=2.6, end=True, zoom='out'),
 ])
 
+V['24-guests-tomorrow'] = dict(style='list', pal=(SAND, ESP, CLAY), hook='Guests tomorrow? 4 easy fixes tonight', end_title='All four, linked', end='Shop them on Pinterest: Linen & Form', items=[
+    dict(img='TRAY_4', fx=0.3, name='A stone tray for the clutter', why='Natural travertine, 15 x 10', price='Under $50'),
+    dict(img='THROW_3', z=1.7, fx=0.3, fy=1.0, name='A knit throw on the sofa', why='Wool blend, 50 x 60 inches', price='Under $35'),
+    dict(img='MOFFE_1', z=1.35, fy=1.0, name='Lamps on, overhead off', why='Dimmable solid wood lamp', price='Under $85'),
+    dict(img='RUG_0', name='A rug you can wash after', why='2x3, non-slip backing', price='Under $10'),
+])
+V['25-sofa-weekend'] = dict(style='check', title='Cozy couch checklist for the long weekend', end='Shop the list on Pinterest: Linen & Form', items=[
+    dict(img='THROW_4', z=1.6, fx=0.6, fy=1.0, line='A heavy knit throw', note='Wool blend, plush texture'),
+    dict(img='WAFFLE_0', line='A lighter one for warm rooms', note='100% cotton waffle'),
+    dict(img='MOFFE_0', line='A lamp you can dim', note='With a built-in timer'),
+    dict(img='TRAY_4', fx=0.3, line='A tray for drinks and remotes', note='Natural travertine'),
+    dict(img='RUG810_2', line='A soft rug underfoot', note='Machine washable'),
+])
+V['26-travertine-tray'] = dict(style='spot', name='Natural travertine tray', end='Under $50 · on Pinterest: Linen & Form', hook='The coffee table trick that costs under $50', scenes=[
+    dict(img='TRAY_4', dur=2.6),
+    dict(img='TRAY_0', dur=2.2, cap='100% natural travertine stone'),
+    dict(img='TRAY_3', dur=2.2, cap='No two look the same'),
+    dict(img='TRAY_1', dur=2.2, cap='15 x 10 inches', fx=0.6),
+    dict(img='TRAY_6', dur=2.2, cap='Non-slip pads underneath'),
+    dict(img='TRAY_4', dur=2.6, end=True, zoom='out'),
+])
+V['27-hotel-bedroom'] = dict(style='list', pal=(OLIVE, CREAM, CLAY), hook='Make your bedroom feel like a boutique hotel', end_title='The whole room, linked', end='Shop them on Pinterest: Linen & Form', items=[
+    dict(img='DUVET_0', name='Washed cotton duvet cover', why='Soft, lived-in, linen-like', price='Under $60'),
+    dict(img='LAMPS2_3', name='Matching bedside lamps', why='Ceramic, set of two', price='Under $60'),
+    dict(img='RUG810_1', name='A big vintage-look rug', why='8x10, machine washable', price='Under $85'),
+    dict(img='WAFFLE_4', z=1.4, fx=0.0, fy=1.0, name='A waffle throw on the bed', why='Pre-washed, 100% cotton', price='Under $25'),
+])
+V['28-entryway'] = dict(style='check', title='Entryway checklist before December', end='Shop the list on Pinterest: Linen & Form', items=[
+    dict(img='RUG_0', line='A rug that goes in the washer', note='Non-slip rubber backing'),
+    dict(img='SCONCE_1', z=1.8, fy=0.0, line='Wall sconces by the door', note='Plug-in, set of two'),
+    dict(img='TRAY_1', line='A tray for keys and mail', note='Natural travertine'),
+    dict(img='FLOOR_0', line='A lamp for coming home in the dark', note='Linen-look shade'),
+])
+V['29-waffle-throw'] = dict(style='spot', name='Cotton waffle throw', end='Under $25 · on Pinterest: Linen & Form', hook='Not every throw has to be heavy', scenes=[
+    dict(img='WAFFLE_0', dur=2.6),
+    dict(img='WAFFLE_0', dur=2.2, cap='100% cotton waffle weave', z=1.8, fx=0.5, fy=0.6),
+    dict(img='WAFFLE_4', dur=2.2, cap='Pre-washed, soft from day one'),
+    dict(img='WAFFLE_5', dur=2.2, cap='Lightweight and breathable', z=1.3, fx=0.3, fy=1.0),
+    dict(img='WAFFLE_0', dur=2.6, end=True, zoom='out'),
+])
+V['30-gifts-under-40'] = dict(style='list', pal=(CREAM, OLIVE, CLAY), hook='Gifts under $40 that look high-end', end_title='Every gift, linked', end='Shop them on Pinterest: Linen & Form', items=[
+    dict(img='THROW_4', z=1.6, fx=0.6, fy=1.0, name='Wool blend knit throw', why='Plush, velvety texture', price='Under $35'),
+    dict(img='RIBLAMP_3', name='Ribbed ceramic lamp', why='For a nightstand or dresser', price='Under $40'),
+    dict(img='BOARD_4', name='Acacia serving board', why='For cutting and serving', price='Under $25'),
+    dict(img='SCONCE_1', z=1.8, fy=0.0, name='Plug-in wall sconces', why='Set of two, no wiring', price='Under $35'),
+    dict(img='WAFFLE_5', name='Cotton waffle throw', why='100% cotton, lightweight', price='Under $25'),
+])
+
 if __name__ == '__main__':
     import sys
     name = sys.argv[1]
