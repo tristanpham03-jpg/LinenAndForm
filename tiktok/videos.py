@@ -212,6 +212,63 @@ V['30-gifts-under-40'] = dict(style='list', pal=(CREAM, OLIVE, CLAY), hook='Gift
     dict(img='WAFFLE_5', name='Cotton waffle throw', why='100% cotton, lightweight', price='Under $25'),
 ])
 
+V['31-shelf-styling'] = dict(style='check', title='Shelf styling checklist for December', end='Shop the list on Pinterest: Linen & Form', items=[
+    dict(img='VASE_0', line='Three vases, grouped', note='Whitewashed, with handles'),
+    dict(img='TRAY_4', fx=0.3, line='A stone tray to anchor them', note='Natural travertine'),
+    dict(img='RIBLAMP_3', line='A small lamp for warm light', note='Ribbed ceramic'),
+    dict(img='BOARD_4', line='Something wooden for warmth', note='Acacia, 17 x 13'),
+])
+V['32-linen-pillows'] = dict(style='spot', name='Linen-look pillow covers', end='Set of 2 under $20 · on Pinterest: Linen & Form', hook='The fastest sofa refresh is a pillow cover', scenes=[
+    dict(img='PILLOW_0', dur=2.6),
+    dict(img='PILLOW_2', dur=2.2, cap='Flange edge, neatly stitched', z=1.5, fx=0.8, fy=0.15),
+    dict(img='PILLOW_1', dur=2.2, cap='70% ramie, 30% cotton', z=1.6, fx=0.2, fy=0.0),
+    dict(img='PILLOW_0', dur=2.2, cap='18 x 18, set of two', z=1.4, fx=0.7, fy=0.4),
+    dict(img='PILLOW_4', dur=2.2, cap='Covers only, no inserts'),
+    dict(img='PILLOW_0', dur=2.6, end=True, zoom='out'),
+])
+V['33-december-living-room'] = dict(style='list', pal=(SAND, OLIVE, ESP), hook='5 pieces for a softer December living room', end_title='The whole room, linked', end='Shop them on Pinterest: Linen & Form', items=[
+    dict(img='PILLOW_0', name='Linen-look pillow covers', why='Set of two, flange edge', price='Under $20'),
+    dict(img='THROW_4', z=1.6, fx=0.6, fy=1.0, name='Wool blend throw', why='Plush, velvety knit', price='Under $35'),
+    dict(img='MOFFE_1', z=1.35, fy=1.0, name='Solid wood table lamp', why='Dimmable, with a built-in timer', price='Under $80'),
+    dict(img='VASE_5', name='Textured vase trio', why='Waterproof inside for fresh stems', price='Under $30'),
+    dict(img='RUG810_0', name='Vintage-look area rug', why='8x10, machine washable', price='Under $85'),
+])
+V['34-party-ready'] = dict(style='check', title='Holiday party checklist for your home', end='Shop the list on Pinterest: Linen & Form', items=[
+    dict(img='RUG_0', line='A washable rug at the door', note='2x3, non-slip backing'),
+    dict(img='BOARD_5', line='A board for the cheese spread', note='Acacia, 17 x 13'),
+    dict(img='VASE_3', line='A few stems on the table', note='Waterproof vases, set of 3'),
+    dict(img='SCONCE_1', z=1.8, fy=0.0, line='Soft light instead of overhead', note='Plug-in sconces'),
+    dict(img='THROW_3', z=1.7, fx=0.3, fy=1.0, line='A throw on every sofa', note='Wool blend knit'),
+])
+V['35-vase-trio'] = dict(style='spot', name='Textured vase set of 3', end='Under $30 · on Pinterest: Linen & Form', hook='Three vases, and the shelf is done', scenes=[
+    dict(img='VASE_0', dur=2.6),
+    dict(img='VASE_5', dur=2.2, cap='A set of three, with handles'),
+    dict(img='VASE_3', dur=2.2, cap='Textured, whitewashed finish', z=1.5, fx=0.6, fy=0.4),
+    dict(img='VASE_8', dur=2.2, cap='Waterproof inside'),
+    dict(img='VASE_7', dur=2.2, cap='For fresh or dried stems'),
+    dict(img='VASE_0', dur=2.6, end=True, zoom='out'),
+])
+V['36-winter-nights'] = dict(style='list', pal=(ESP, SAND, CLAY), hook='Winter nights in: 4 things worth having', end_title='All four, linked', end='Shop them on Pinterest: Linen & Form', items=[
+    dict(img='FLOOR_3', name='An arched floor lamp', why='Linen-look shade over the chair', price='Under $30'),
+    dict(img='THROW_3', z=1.7, fx=0.3, fy=1.0, name='A heavy knit throw', why='Wool blend, 50 x 60 inches', price='Under $35'),
+    dict(img='JARLAMP_3', name='A big ceramic lamp', why='23 inches, 3-way switch', price='Under $80'),
+    dict(img='WAFFLE_0', name='A light cotton throw', why='For when the heat kicks on', price='Under $25'),
+])
+V['37-styled-bed'] = dict(style='check', title='Make the bed look styled in two minutes', end='Shop the list on Pinterest: Linen & Form', items=[
+    dict(img='DUVET_0', line='A washed cotton duvet cover', note='Hidden zipper, corner ties'),
+    dict(img='PILLOW_0', line='Two linen-look pillow covers', note='18 x 18, flange edge'),
+    dict(img='WAFFLE_4', z=1.4, fx=0.0, fy=1.0, line='A throw across the foot', note='Pre-washed cotton waffle'),
+    dict(img='LAMPS2_3', line='Matching lamps on both sides', note='Ceramic, set of two'),
+])
+V['38-knit-throw'] = dict(style='spot', name='Wool blend knit throw', end='Under $35 · on Pinterest: Linen & Form', hook='Skip the blanket pile. Get one good throw.', scenes=[
+    dict(img='THROW_3', dur=2.6, z=1.4, fx=0.3, fy=1.0),
+    dict(img='THROW_4', dur=2.2, cap='Brown and cream knit', z=1.6, fx=0.6, fy=1.0),
+    dict(img='THROW_5', dur=2.2, cap='Made with 10% real wool', z=1.6, fx=0.0, fy=1.0),
+    dict(img='THROW_3', dur=2.2, cap='Plush, velvety texture', z=1.9, fx=0.6, fy=0.5),
+    dict(img='THROW_0', dur=2.2, cap='50 x 60 inches'),
+    dict(img='THROW_3', dur=2.6, end=True, zoom='out', z=1.4, fx=0.3, fy=1.0),
+])
+
 if __name__ == '__main__':
     import sys
     name = sys.argv[1]

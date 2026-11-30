@@ -41,3 +41,9 @@ Real Amazon listing photos via the share-button method, linked straight to Amazo
 | Joydeco | B0FDGN851V | Apartment Essentials | /pin/1000221398519478443/ |
 
 Tip for the share-button flow: take a screenshot after the page loads before typing in the board search; the board panel doesn't render until then.
+
+## Added 2026-11-30 (share-button method)
+| ASIN | Product | Board |
+|---|---|---|
+| B0CKRBWK64 | Foindtower linen-look pillow covers 18x18, set of 2 | Neutral Living Room |
+| B0DXBR8TYV | Whitewashed textured vase set of 3 | Expensive-Looking Home Finds |
